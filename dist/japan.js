@@ -100,3 +100,11 @@ document.querySelector('.mobile-chat-fab')?.addEventListener('click',()=>documen
  shortcut.classList.add('on-homepage');
  observer.observe(home);
 })();
+
+// All general contact actions use the channel chooser.
+document.addEventListener('click',event=>{
+ const action=event.target.closest('[data-order-options]');
+ if(!action)return;
+ event.preventDefault();
+ document.querySelector('#order-now')?.click();
+});
