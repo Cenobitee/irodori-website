@@ -117,7 +117,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Shrimp Tempura Roll",
-        "description": "A classic favorite! Crispy fried tempura battered shrimp in a delectable roll with splash of eel sauce!"
+        "description": "A classic favorite! Crispy fried tempura battered shrimp in a delectable roll with splash of eel sauce!",
+        "image": "shrimp-tempura-roll.png"
       },
       {
         "soldOut": true,
