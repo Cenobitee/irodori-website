@@ -37,45 +37,14 @@
     "serving": "6 pieces"
   },
   {
-    "name": "Salmon Avocado Maki",
-    "price": 699,
-    "description": "Creamy!"
-  },
-  {
     "name": "Spicy Salmon Maki",
     "price": 650,
     "description": "A full tray of extra spicy salmon sashimi maki roll. Nori outside"
   },
   {
-    "name": "Tuna Teka Maki Roll",
-    "price": 625,
-    "description": "Tuna sashimi in nori and perfect sleek, thin sushi rice, 6 pcs",
-    "serving": "6 pieces"
-  },
-  {
-    "name": "Tuna Teka Spicy Maki",
-    "price": 625,
-    "description": "Mouth on Fire!"
-  },
-  {
-    "name": "Sesame salmon tartare avocado roll",
-    "price": 625,
-    "description": "Bite sized delicate morsels of spicy salmon delight!"
-  },
-  {
     "name": "Spicy Salmon tartare Avocado roll",
     "price": 700,
     "description": "Bite sized delicate morsels of spicy premium salmon delight!"
-  },
-  {
-    "name": "Tuna Mayo Roll",
-    "price": 545,
-    "description": "Cooked tuna mayo, cucumber, avocado rolled in black caviar roe"
-  },
-  {
-    "name": "Salmon Avocado Rice Outside Roll",
-    "price": 699,
-    "description": ""
   },
   {
     "name": "Shrimp Tempura Roll",

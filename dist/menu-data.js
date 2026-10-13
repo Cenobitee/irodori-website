@@ -30,36 +30,12 @@ window.IRODORI_MENU=[
         650
       ],
       [
-        "Salmon Avocado Maki",
-        699
-      ],
-      [
         "Spicy Salmon Maki",
         650
       ],
       [
-        "Tuna Teka Maki Roll · 6 pieces",
-        625
-      ],
-      [
-        "Tuna Teka Spicy Maki",
-        625
-      ],
-      [
-        "Sesame salmon tartare avocado roll",
-        625
-      ],
-      [
         "Spicy Salmon tartare Avocado roll",
         700
-      ],
-      [
-        "Tuna Mayo Roll",
-        545
-      ],
-      [
-        "Salmon Avocado Rice Outside Roll",
-        699
       ],
       [
         "Shrimp Tempura Roll",
@@ -130,44 +106,13 @@ window.IRODORI_MENU=[
       },
       {
         "soldOut": false,
-        "name": "Salmon Avocado Maki",
-        "description": "Creamy!",
-        "image": "salmon-avocado-maki.png"
-      },
-      {
-        "soldOut": false,
         "name": "Spicy Salmon Maki",
         "description": "A full tray of extra spicy salmon sashimi maki roll. Nori outside"
       },
       {
         "soldOut": false,
-        "name": "Tuna Teka Maki Roll",
-        "description": "Tuna sashimi in nori and perfect sleek, thin sushi rice, 6 pcs"
-      },
-      {
-        "soldOut": false,
-        "name": "Tuna Teka Spicy Maki",
-        "description": "Mouth on Fire!"
-      },
-      {
-        "soldOut": false,
-        "name": "Sesame salmon tartare avocado roll",
-        "description": "Bite sized delicate morsels of spicy salmon delight!"
-      },
-      {
-        "soldOut": false,
         "name": "Spicy Salmon tartare Avocado roll",
         "description": "Bite sized delicate morsels of spicy premium salmon delight!"
-      },
-      {
-        "soldOut": false,
-        "name": "Tuna Mayo Roll",
-        "description": "Cooked tuna mayo, cucumber, avocado rolled in black caviar roe"
-      },
-      {
-        "soldOut": false,
-        "name": "Salmon Avocado Rice Outside Roll",
-        "description": ""
       },
       {
         "soldOut": false,
