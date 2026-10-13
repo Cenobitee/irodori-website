@@ -113,7 +113,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": true,
         "name": "Inari Cali Roll",
-        "description": "Whole crabstick, cucumber, avocado inside sweet savoury tofu skin"
+        "description": "Whole crabstick, cucumber, avocado inside sweet savoury tofu skin",
+        "image": "inari-cali-roll.png"
       },
       {
         "soldOut": false,
