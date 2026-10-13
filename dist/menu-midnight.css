@@ -201,3 +201,6 @@
 /* Match the reference popup: wide and nearly full-height. */
 #varieties-dialog{width:min(980px,94vw);max-width:94vw;height:98svh;max-height:98svh;box-sizing:border-box;margin:auto;padding:28px;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable}
 @media(max-width:650px){#varieties-dialog{width:94vw;max-width:94vw;height:94svh;max-height:94svh;padding:22px 16px}}
+
+#varieties-dialog h2 em[lang=ja]{font-family:'Noto Sans JP','Yu Gothic',sans-serif;font-size:.72em;font-style:normal;font-weight:800;vertical-align:middle}
+
