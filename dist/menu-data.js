@@ -249,7 +249,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Yaki Onigiri",
-        "description": ""
+        "description": "",
+        "image": "yaki-onigiri.png"
       },
       {
         "soldOut": false,
