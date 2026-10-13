@@ -1,0 +1,6 @@
+window.IRODORI_MENU=[
+ {id:'sushi',name:'Sushi rolls',category:'Sushi',jp:'巻き寿司',image:'sushi-rolls-photo.jpg',description:'Nori, seasoned rice, and a delicious centre. Little rolls with plenty of personality.',options:[['Salmon & cucumber · 8 pieces',650],['Tuna & cucumber · 8 pieces',680],['Cucumber & avocado · 8 pieces',450]]},
+ {id:'nigiri',name:'Nigiri',category:'Nigiri',jp:'握り寿司',image:'nigiri-menu-photo.jpg',description:'A delicate topping on a pillow of rice. A beautifully simple Japanese classic.',options:[['Salmon nigiri · 4 pieces',550],['Tuna nigiri · 4 pieces',600],['Mixed nigiri · 6 pieces',850]]},
+ {id:'onigiri',name:'Onigiri',category:'Onigiri',jp:'おにぎり',image:'onigiri-menu-photo.jpg',description:'Comfort in the palm of your hand. Japanese rice, a savoury filling, and a crisp nori wrap.',options:[['Salmon onigiri · 2 pieces',350],['Tuna mayo onigiri · 2 pieces',320],['Sesame onigiri · 2 pieces',250]]},
+ {id:'sashimi',name:'Sashimi',category:'Sashimi',jp:'刺身',image:'sashimi-menu-photo.jpg',description:'Delicate slices of fish, served simply. Let the texture and flavour take centre stage.',options:[['Salmon sashimi · 6 slices',750],['Tuna sashimi · 6 slices',800],['Mixed sashimi · 8 slices',1000]]}
+];
