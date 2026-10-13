@@ -130,7 +130,7 @@ document.addEventListener('click',event=>{
 (() => {
  const reduced=matchMedia('(prefers-reduced-motion: reduce)');
  const layer=document.createElement('div');layer.className='sakura-layer cover-visible';layer.setAttribute('aria-hidden','true');
- const count=matchMedia('(max-width:620px)').matches?9:18;
+ const count=matchMedia('(max-width:620px)').matches?14:28;
  for(let i=0;i<count;i++){
   const petal=document.createElement('span');petal.className='sakura-petal';
   petal.style.cssText=`--petal-left:${(i*37.7)%100}%;--petal-size:${8+(i%5)*2}px;--petal-duration:${16+(i%7)*2}s;--petal-delay:${-i*2.7}s;--petal-drift:${(i%2?1:-1)*(35+(i%4)*22)}px;`;
