@@ -204,3 +204,8 @@
 
 #varieties-dialog h2 em[lang=ja]{font-family:'Noto Sans JP','Yu Gothic',sans-serif;font-size:.72em;font-style:normal;font-weight:800;vertical-align:middle}
 
+/* A quiet invitation instead of a full-width callout. */
+#menu .category-explore{width:auto;align-self:flex-start;gap:12px;margin:0 16px 18px;padding:5px 0;background:transparent;color:#a80e29;border:0;border-bottom:1px solid #a80e2960;border-radius:0;box-shadow:none;font-size:12px;font-weight:700;line-height:1.3}
+#menu .category-explore span{font-size:18px;color:#a80e29}
+#menu .category-cover:hover .category-explore{background:transparent;color:#d71336;border-bottom-color:#d71336}
+#menu .category-cover:hover .category-explore span{color:#d71336}
