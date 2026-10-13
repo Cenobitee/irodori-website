@@ -110,7 +110,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Tamago Egg Maki",
-        "description": "Japanese tamago nori roll"
+        "description": "Japanese tamago nori roll",
+        "image": "tamago-egg-maki.jpg"
       },
       {
         "soldOut": false,
