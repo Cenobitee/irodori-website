@@ -34,10 +34,6 @@ window.IRODORI_MENU=[
         650
       ],
       [
-        "Spicy Salmon tartare Avocado roll",
-        700
-      ],
-      [
         "Shrimp Tempura Roll",
         550
       ]
@@ -93,11 +89,6 @@ window.IRODORI_MENU=[
         "soldOut": false,
         "name": "Spicy Salmon Maki",
         "description": "A full tray of extra spicy salmon sashimi maki roll. Nori outside"
-      },
-      {
-        "soldOut": false,
-        "name": "Spicy Salmon tartare Avocado roll",
-        "description": "Bite sized delicate morsels of spicy premium salmon delight!"
       },
       {
         "soldOut": false,

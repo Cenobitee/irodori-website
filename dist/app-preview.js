@@ -2,9 +2,10 @@ const menu=window.IRODORI_MENU;
 const $=s=>document.querySelector(s);let category='All',cart=[];try{const saved=JSON.parse(localStorage.getItem('irodori-cart')||'[]');if(Array.isArray(saved))cart=saved.filter(x=>menu.some(p=>p.id===x.id&&Number.isInteger(x.option)&&p.options[x.option])&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99)}catch{}
 const money=n=>n==null?'Ask for price':'৳'+n.toLocaleString('en-BD');
 let menuPage=0;
-const pageSize=4;
+const pageSize=5;
 function renderMenu(){
  const term=$('#search').value.toLowerCase().trim();
+ $('#menu-grid').classList.toggle('varieties-grid',category!=='All'||!!term);
  if(category==='All'&&!term){
  const copy={Sushi:'Rolled rice, nori and your favourite fillings.',Nigiri:'A delicate topping over seasoned rice.',Onigiri:'Rice, savoury fillings and a little comfort.',Sashimi:'Explore salmon, tuna and more.'};
  $('#menu-grid').innerHTML=menu.map(p=>`<article class="food-card category-card"><button class="category-cover" data-open-category="${p.category}" aria-label="View ${p.category} varieties"><div class="food-image"><img src="assets/${p.image}" alt="${p.category}" loading="lazy"></div><h3>${p.category}</h3><p>${copy[p.category]}</p><div class="category-explore">Explore ${p.options.length} varieties <span>↗</span></div></button></article>`).join('');
