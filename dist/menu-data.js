@@ -131,7 +131,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Salmon Avocado Maki",
-        "description": "Creamy!"
+        "description": "Creamy!",
+        "image": "salmon-avocado-maki.png"
       },
       {
         "soldOut": false,
