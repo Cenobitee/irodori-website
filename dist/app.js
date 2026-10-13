@@ -1,8 +1,8 @@
 const menu=[
- {id:'sushi',name:'Sushi rolls',category:'Sushi',jp:'巻き寿司',image:'sushi.jpg',description:'Nori, seasoned rice, and a delicious centre. Little rolls with plenty of personality.',options:[['Salmon & cucumber · 8 pieces',650],['Tuna & cucumber · 8 pieces',680],['Cucumber & avocado · 8 pieces',450]]},
- {id:'nigiri',name:'Nigiri',category:'Nigiri',jp:'握り寿司',image:'hero.jpg',description:'A delicate topping on a pillow of rice. A beautifully simple Japanese classic.',options:[['Salmon nigiri · 4 pieces',550],['Tuna nigiri · 4 pieces',600],['Mixed nigiri · 6 pieces',850]]},
- {id:'onigiri',name:'Onigiri',category:'Onigiri',jp:'おにぎり',image:'onigiri.jpg',description:'Comfort in the palm of your hand. Japanese rice, a savoury filling, and a crisp nori wrap.',options:[['Salmon onigiri · 2 pieces',350],['Tuna mayo onigiri · 2 pieces',320],['Sesame onigiri · 2 pieces',250]]},
- {id:'sashimi',name:'Sashimi',category:'Sashimi',jp:'刺身',image:'sashimi.jpg',description:'Delicate slices of fish, served simply. Let the texture and flavour take centre stage.',options:[['Salmon sashimi · 6 slices',750],['Tuna sashimi · 6 slices',800],['Mixed sashimi · 8 slices',1000]]}
+ {id:'sushi',name:'Sushi rolls',category:'Sushi',jp:'巻き寿司',image:'sushi-rolls-photo.jpg',description:'Nori, seasoned rice, and a delicious centre. Little rolls with plenty of personality.',options:[['Salmon & cucumber · 8 pieces',650],['Tuna & cucumber · 8 pieces',680],['Cucumber & avocado · 8 pieces',450]]},
+ {id:'nigiri',name:'Nigiri',category:'Nigiri',jp:'握り寿司',image:'nigiri-menu-photo.jpg',description:'A delicate topping on a pillow of rice. A beautifully simple Japanese classic.',options:[['Salmon nigiri · 4 pieces',550],['Tuna nigiri · 4 pieces',600],['Mixed nigiri · 6 pieces',850]]},
+ {id:'onigiri',name:'Onigiri',category:'Onigiri',jp:'おにぎり',image:'onigiri-menu-photo.jpg',description:'Comfort in the palm of your hand. Japanese rice, a savoury filling, and a crisp nori wrap.',options:[['Salmon onigiri · 2 pieces',350],['Tuna mayo onigiri · 2 pieces',320],['Sesame onigiri · 2 pieces',250]]},
+ {id:'sashimi',name:'Sashimi',category:'Sashimi',jp:'刺身',image:'sashimi-menu-photo.jpg',description:'Delicate slices of fish, served simply. Let the texture and flavour take centre stage.',options:[['Salmon sashimi · 6 slices',750],['Tuna sashimi · 6 slices',800],['Mixed sashimi · 8 slices',1000]]}
 ];
 const $=s=>document.querySelector(s);let category='All',cart=[];try{const saved=JSON.parse(localStorage.getItem('irodori-cart')||'[]');if(Array.isArray(saved))cart=saved.filter(x=>menu.some(p=>p.id===x.id&&Number.isInteger(x.option)&&p.options[x.option])&&Number.isInteger(x.qty)&&x.qty>0&&x.qty<=99)}catch{}
 const money=n=>'৳'+n.toLocaleString('en-BD');
@@ -18,3 +18,13 @@ const date=$('input[name="date"]');const today=new Date();const localDay=`${toda
 $('select[name="type"]').addEventListener('change',e=>{const delivery=e.target.value==='Delivery request';$('#address-label').hidden=!delivery;$('textarea[name="address"]').required=delivery});
 $('#checkout').addEventListener('submit',e=>{e.preventDefault();if(!cart.length)return;const f=new FormData(e.target);if(String(f.get('date'))<localDay){date.setCustomValidity('Choose today or a future date.');date.reportValidity();return}const total=cart.reduce((s,x)=>s+menu.find(p=>p.id===x.id).options[x.option][1]*x.qty,0);const lines=['Hi IRODORI! I would like to request an order.','',...cart.map(x=>{const p=menu.find(p=>p.id===x.id);return `${x.qty} × ${p.options[x.option][0]} — ${money(p.options[x.option][1]*x.qty)}`}),'',`Estimated subtotal (sample prices): ${money(total)}`,`Name: ${String(f.get('customer')).trim()}`,`Phone: ${String(f.get('phone')).trim()}`,`Type: ${f.get('type')}`];if(f.get('type')==='Delivery request')lines.push(`Address: ${String(f.get('address')).trim()}`);lines.push(`Preferred date: ${f.get('date')}`);if(String(f.get('notes')).trim())lines.push(`Notes: ${String(f.get('notes')).trim()}`);lines.push('','Please confirm availability, final prices, delivery/pickup arrangements and payment details.');const link=document.createElement('a');link.href='https://wa.me/8801576686100?text='+encodeURIComponent(lines.join('\n'));link.target='_blank';link.rel='noopener';link.click();$('#order-status').textContent='Your request is ready in WhatsApp. Send the message there to contact IRODORI. Your order is confirmed after we reply.'});date.addEventListener('input',()=>date.setCustomValidity(''));
 $('#year').textContent=new Date().getFullYear();save();renderMenu();
+
+
+// Marquee links select the requested category and jump straight to its menu controls.
+document.querySelectorAll('.ribbon').forEach(ribbon=>ribbon.addEventListener('click',e=>{
+ const link=e.target.closest('[data-menu-category]');if(!link)return;
+ e.preventDefault();category=link.dataset.menuCategory;$('#search').value='';
+ document.querySelectorAll('.filters [data-category]').forEach(button=>{const active=button.dataset.category===category;button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active))});
+ renderMenu();history.replaceState(null,'','#menu');
+ document.querySelector('.menu-tools').scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'});
+}));

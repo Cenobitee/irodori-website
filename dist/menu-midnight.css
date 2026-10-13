@@ -1,0 +1,160 @@
+/* Wasabi menu concept. */
+#menu{background:#d9e4b9;background-image:radial-gradient(#6b775322 1px,transparent 1px);background-size:9px 9px;color:#222c26;border-block:8px solid #222c26}
+#menu .section-heading h2{color:#222c26;text-shadow:none}
+#menu .section-heading h2 em{color:#fff6e5;background:#d71336;padding:0 .12em;box-shadow:5px 5px #222c26}
+#menu .menu-tools{border-color:#222c2655}
+#menu .filters button{background:#fff6e5;color:#222c26;border:2px solid #222c26;box-shadow:3px 3px #222c26;border-radius:4px;padding:12px 24px}
+#menu .filters button.active,#menu .filters button.active:hover{background:#222c26;color:#fff6e5;border-color:#222c26;box-shadow:3px 3px #d71336}
+#menu .filters button:hover{background:#d71336;color:#fff6e5}
+#menu .search,#menu .search input{color:#222c26;border-color:#222c2680}
+#menu .search input::placeholder{color:#4e5e4d}
+#menu .sample-note,#menu .imagery-note{color:#4e5e4d!important}
+#menu .food-card{background:#fff6e5;color:#222c26;border:2px solid #222c26;border-radius:2px 24px 2px 2px;overflow:hidden;box-shadow:6px 6px #222c26}
+#menu .food-card h3,#menu .food-bottom strong{color:#222c26}
+#menu .food-card p{color:#4e5e4d}
+#menu .food-bottom{border-color:#222c2633}
+#menu .food-bottom button{background:#d71336;color:#fff6e5;border-color:#222c26;box-shadow:3px 3px #222c26;border-radius:4px}
+#menu .menu-help{background:#222c26;color:#fff6e5!important;border:2px solid #222c26;box-shadow:4px 4px #d71336;border-radius:0}
+#menu .menu-help p,#menu .menu-help strong,#menu .menu-help a{color:#fff6e5!important}
+#menu a{color:#222c26}
+/* Flush menu edge and higher heading. */
+#menu{border-top:0;padding-top:34px;scroll-margin-top:0}
+#menu .section-heading{margin-top:0}
+#menu .section-heading h2{margin-top:0}
+@media(max-width:620px){#menu{padding-top:24px}}
+/* Clean menu controls. */
+#menu .search,#menu .menu-tools + .sample-note{display:none!important}
+#menu .menu-tools{border-bottom:0;padding-bottom:0}
+/* Compact cards with larger, carefully framed food photography. */
+#menu .section-heading{margin-bottom:28px}
+#menu .menu-tools{margin-bottom:24px}
+#menu .menu-grid{gap:22px;align-items:stretch}
+#menu .food-card{display:flex;flex-direction:column;padding-bottom:16px;box-shadow:4px 4px #222c26}
+#menu .food-card .food-image{aspect-ratio:1.12;overflow:hidden;margin:0;border-bottom:1px solid #222c2633}
+#menu .food-card .food-image img{width:100%;height:100%;object-fit:cover;object-position:center;transform:scale(1.025);filter:saturate(1.08) contrast(1.025)!important;transition:transform .45s ease}
+#menu .food-card:nth-child(2) .food-image img{object-position:52% 52%}
+#menu .food-card:nth-child(3) .food-image img{transform:scale(1.04);object-position:50% 54%}
+#menu .food-card:nth-child(4) .food-image img{transform:scale(1.06);object-position:48% 50%}
+#menu .food-card:hover .food-image img{transform:scale(1.075)}
+#menu .food-card h3{margin:18px 18px 8px;font-size:clamp(28px,2.2vw,37px);line-height:1.05}
+#menu .food-card p{margin:0 18px 16px;min-height:0;padding:0;line-height:1.65;font-size:13px;flex:1}
+#menu .food-bottom{margin:0 18px;padding-top:12px;gap:12px}
+#menu .food-bottom small{font-size:9px}
+#menu .food-bottom strong{font-size:26px}
+#menu .food-bottom button{width:38px;height:38px;flex-shrink:0}
+@media(max-width:620px){#menu .food-card .food-image{aspect-ratio:1.25}#menu .menu-grid{gap:22px}#menu .food-card h3{font-size:32px}}
+/* Keep the complete nigiri serving inside its photo frame. */
+#menu .food-card .food-image img[src="assets/nigiri-menu-photo.jpg"]{transform:none;object-position:50% 75%;object-fit:cover}
+#menu .food-card:hover .food-image img[src="assets/nigiri-menu-photo.jpg"]{transform:none}
+
+/* A balanced desktop menu that fits the cards and help bar in one view. */
+@media(min-width:1051px){
+#menu{padding-block:24px;min-height:100svh}
+#menu .section-heading{margin-bottom:22px}
+#menu .section-heading h2{font-size:clamp(50px,5.2vw,84px);line-height:.96;margin-bottom:0}
+#menu .menu-tools{margin-bottom:18px}
+#menu .filters button{padding:9px 20px;min-height:40px;font-size:18px}
+#menu .food-card .food-image{aspect-ratio:auto;height:clamp(160px,27svh,260px)}
+#menu .food-card{padding-bottom:12px}
+#menu .food-card h3{font-size:30px;margin:14px 16px 7px}
+#menu .food-card p{font-size:12px;line-height:1.55;margin:0 16px 12px}
+#menu .food-bottom{margin-inline:16px;padding-top:9px}
+#menu .food-bottom strong{font-size:23px}
+#menu .food-bottom button{width:34px;height:34px}
+#menu .imagery-note{margin-block:12px;font-size:10px}
+#menu .menu-help{margin-top:14px;padding:16px 22px;min-height:54px}
+}
+@media(min-width:1051px){#menu .section-heading h2{font-size:clamp(46px,4.6vw,76px)}#menu .section-heading{margin-bottom:12px}#menu .food-card .food-image{height:clamp(140px,22svh,220px)}#menu .menu-tools{margin-bottom:14px}#menu .menu-help{margin-top:10px;padding-block:13px;min-height:48px}}
+/* Give food photos the remaining screen height without cutting the dishes. */
+@media(min-width:1051px){
+#menu .food-card .food-image{height:clamp(170px,calc(100svh - 540px),380px);background:#fff6e5}
+#menu .food-card .food-image img,#menu .food-card:hover .food-image img,#menu .food-card .food-image img[src="assets/nigiri-menu-photo.jpg"]{object-fit:contain;object-position:center;transform:none}
+#menu .menu-help{margin-bottom:0}
+}
+/* Desktop menu: distribute the available viewport between content and photos. */
+@media(min-width:1051px){
+#menu{height:100svh;min-height:0;box-sizing:border-box;display:flex;flex-direction:column;padding:20px 5vw 22px;overflow:visible;border-bottom:0}
+#menu .section-heading{flex:none;margin:0 0 18px;padding:0}
+#menu .section-heading h2{font-size:clamp(44px,6.8svh,68px);line-height:.94;margin:0;transform:none}
+#menu .menu-tools{flex:none;margin:0 0 18px;padding:0;min-height:40px}
+#menu .menu-grid{flex:1;min-height:0;grid-template-rows:minmax(0,1fr);gap:22px;margin:0}
+#menu .food-card{height:100%;min-height:0;padding-bottom:12px;display:flex;flex-direction:column}
+#menu .food-card .food-image{flex:1;min-height:0;height:auto;aspect-ratio:auto;background:#fff6e5}
+#menu .food-card .food-image img,#menu .food-card:hover .food-image img,#menu .food-card .food-image img[src="assets/nigiri-menu-photo.jpg"]{height:100%;width:100%;object-fit:cover;object-position:50% 65%;transform:none}
+#menu .food-card h3{flex:none;font-size:29px;margin:12px 16px 6px}
+#menu .food-card p{flex:none;font-size:12px;line-height:1.5;min-height:54px;margin:0 16px 10px}
+#menu .food-bottom{flex:none;margin:0 16px;padding-top:8px}
+#menu .imagery-note{flex:none;margin:10px 0 0;font-size:10px;line-height:1.5}
+#menu .menu-help{flex:none;margin:12px 0 0;padding:14px 20px;min-height:48px}
+#menu::after{display:none}
+}
+@media(min-width:1051px){#menu .section-heading{width:100%;margin-bottom:22px}#menu .section-heading>div{width:100%}#menu .section-heading h2{white-space:nowrap;font-size:clamp(38px,4.5vw,78px);letter-spacing:1.5px}#menu .section-heading h2 br{display:none}#menu .section-heading h2 em{margin-left:.08em}}
+/* Light, clean menu help bar. */
+#menu .imagery-note{display:none!important}
+#menu .menu-help{background:#fff6e5;color:#222c26!important;border:2px solid #222c26;box-shadow:3px 3px #222c26}
+#menu .menu-help p,#menu .menu-help strong,#menu .menu-help span,#menu .menu-help a{color:#222c26!important}
+#menu .menu-help a:hover{color:#d71336!important}
+#menu .menu-quick-help{display:flex;flex-direction:column;gap:7px;align-items:flex-end;text-align:right;font:11px/1.5 'DM Sans',Arial,sans-serif;color:#40513f;flex-shrink:0}
+#menu .menu-quick-help a{font-weight:700;color:#222c26;border-bottom:1px solid #222c2660;padding-bottom:3px}
+#menu .menu-quick-help a:hover{color:#0866ff;border-color:#0866ff}
+@media(min-width:1051px){#menu .section-heading{display:flex;align-items:center;gap:20px}#menu .section-heading>div:first-child{width:auto;min-width:0}#menu .section-heading h2{font-size:clamp(36px,3.6vw,64px)}#menu .menu-quick-help{margin-left:auto;max-width:240px}}
+@media(max-width:1050px){#menu .menu-quick-help{margin:16px 0 0;align-items:flex-start;text-align:left}}
+/* Floating sushi help box. */
+#menu .menu-quick-help{position:relative;background:#fff6e5;border:2px solid #222c26;border-radius:24px 24px 12px 12px;padding:15px 17px 12px 54px;min-height:67px;box-shadow:3px 4px #222c26;gap:4px;text-align:left;align-items:flex-start;animation:sushi-help-float 3.8s ease-in-out infinite;font-size:10px;max-width:255px}
+#menu .menu-quick-help::before{content:'';position:absolute;left:13px;top:21px;width:28px;height:27px;border:2px solid #222c26;border-radius:50%;background:radial-gradient(circle at 45% 42%,#f28c62 0 5px,#80a15b 5px 8px,#fff6e5 8px 11px,#222c26 11px);box-shadow:0 5px #222c26;transform:rotate(-12deg)}
+#menu .menu-quick-help::after{content:'';position:absolute;left:15px;top:8px;width:22px;height:3px;background:#d71336;border-radius:50%;opacity:.6}
+#menu .menu-quick-help a{font-size:11px;border-bottom:0;color:#d71336}
+#menu .menu-quick-help:hover{animation-play-state:paused;box-shadow:4px 6px #222c26}
+@keyframes sushi-help-float{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-4px) rotate(1deg)}}
+@media(prefers-reduced-motion:reduce){#menu .menu-quick-help{animation:none}}
+/* Simple sushi mascot and speech bubble. */
+#menu .menu-quick-help{background:#fff6e5;border:1.5px solid #222c26;border-radius:10px;padding:12px 14px;margin-left:auto;max-width:225px;min-height:0;box-shadow:2px 2px #222c26;animation:none;font-size:11px;gap:5px}
+#menu .menu-quick-help::before{left:-47px;top:50%;margin-top:-18px;width:34px;height:34px;border:3px solid #222c26;border-radius:50%;background:radial-gradient(circle at 50% 50%,#f28c62 0 6px,#7c9d58 6px 9px,#fff6e5 9px 14px,#222c26 14px);box-shadow:0 4px #222c26;transform:none;animation:sushi-badge-bob 3s ease-in-out infinite}
+#menu .menu-quick-help::after{left:-7px;top:50%;margin-top:-5px;width:10px;height:10px;border-left:1.5px solid #222c26;border-bottom:1.5px solid #222c26;background:#fff6e5;opacity:1;border-radius:0;transform:rotate(45deg)}
+#menu .menu-quick-help a{font-size:11px;color:#d71336}
+#menu .menu-quick-help:hover{box-shadow:2px 2px #222c26}
+@keyframes sushi-badge-bob{0%,80%,100%{translate:0 0}90%{translate:0 -3px}}
+@media(max-width:1050px){#menu .menu-quick-help{margin-left:46px}}
+@media(prefers-reduced-motion:reduce){#menu .menu-quick-help::before{animation:none}}
+/* Onigiri thinking about the next bite. */
+#menu .menu-quick-help{margin-left:auto;margin-right:72px;border-radius:24px;max-width:215px;padding:12px 15px;box-shadow:2px 3px #222c26;position:relative}
+#menu .menu-quick-help::before{left:auto;right:-76px;top:50%;margin-top:-27px;width:62px;height:62px;border:0;border-radius:0;background:url('assets/onigiri-thinking.png') center/contain no-repeat;box-shadow:none;animation:onigiri-think 4s ease-in-out infinite}
+#menu .menu-quick-help::after{left:auto;right:-17px;top:60%;margin:0;width:9px;height:9px;border:1.5px solid #222c26;border-radius:50%;background:#fff6e5;transform:none;box-shadow:10px 10px 0 -2px #fff6e5,10px 10px 0 -1px #222c26}
+@keyframes onigiri-think{0%,100%{transform:rotate(-4deg) translateY(0)}50%{transform:rotate(3deg) translateY(-3px)}}
+@media(max-width:1050px){#menu .menu-quick-help{margin-left:0;margin-right:76px;max-width:235px}}
+@media(prefers-reduced-motion:reduce){#menu .menu-quick-help::before{animation:none}}
+/* Thought cloud above the onigiri, with dots leading to its head. */
+#menu .menu-quick-help{border-radius:48% 44% 46% 42% / 38% 42% 44% 40%;padding:17px 24px 18px;max-width:235px;margin-right:42px;margin-bottom:25px;box-shadow:2px 3px #222c26}
+#menu .menu-quick-help::before{right:-42px;top:auto;bottom:-27px;margin:0;width:64px;height:64px;animation:onigiri-think 4s ease-in-out infinite}
+#menu .menu-quick-help::after{right:12px;top:auto;bottom:-12px;width:12px;height:12px;margin:0;border:1.5px solid #222c26;border-radius:50%;background:#fff6e5;box-shadow:13px 11px 0 -2px #fff6e5,13px 11px 0 -1px #222c26,24px 18px 0 -3px #fff6e5,24px 18px 0 -2px #222c26;z-index:1}
+@media(max-width:1050px){#menu .menu-quick-help{margin-right:42px;margin-bottom:28px}}
+/* Keep the thought bubble clear of the character outline. */
+#menu .menu-quick-help{margin-right:76px;max-width:215px}
+#menu .menu-quick-help::before{right:-76px;bottom:-20px;width:62px;height:62px}
+#menu .menu-quick-help::after{right:-14px;bottom:4px;width:11px;height:11px;box-shadow:13px 10px 0 -2px #fff6e5,13px 10px 0 -1px #222c26,25px 17px 0 -3px #fff6e5,25px 17px 0 -2px #222c26}
+/* Extra clearance for the full animated character and thought dots. */
+#menu .menu-quick-help{margin-right:108px}
+#menu .menu-quick-help::before{right:-108px;bottom:-14px;animation:none}
+#menu .menu-quick-help::after{right:-19px;bottom:6px;width:10px;height:10px;box-shadow:16px 8px 0 -2px #fff6e5,16px 8px 0 -1px #222c26,30px 13px 0 -3px #fff6e5,30px 13px 0 -2px #222c26}
+@media(max-width:1050px){#menu .menu-quick-help{margin-right:108px}}
+/* Onigiri on the left, message on the right. */
+#menu .menu-quick-help{margin-right:0;margin-left:auto}
+#menu .menu-quick-help::before{right:auto;left:-108px;bottom:-14px}
+#menu .menu-quick-help::after{right:auto;left:-19px;bottom:6px;box-shadow:-16px 8px 0 -2px #fff6e5,-16px 8px 0 -1px #222c26,-30px 13px 0 -3px #fff6e5,-30px 13px 0 -2px #222c26}
+@media(max-width:1050px){#menu .menu-quick-help{margin-left:108px;margin-right:0}}
+/* Sequential thoughts travel from the lowered onigiri to the cloud. */
+#menu .menu-quick-help::before{bottom:-25px}
+#menu .menu-quick-help::after{display:none}
+#menu .thought-trail{position:absolute;left:-47px;bottom:-1px;width:44px;height:28px;pointer-events:none}
+#menu .thought-trail i{position:absolute;display:block;background:#fff6e5;border:1.5px solid #222c26;border-radius:50%;animation:thought-appear 2.8s ease-in-out infinite;opacity:0}
+#menu .thought-trail i:nth-child(1){width:6px;height:6px;left:0;bottom:0;animation-delay:0s}
+#menu .thought-trail i:nth-child(2){width:9px;height:9px;left:14px;bottom:8px;animation-delay:.35s}
+#menu .thought-trail i:nth-child(3){width:12px;height:12px;left:29px;bottom:16px;animation-delay:.7s}
+@keyframes thought-appear{0%,12%{opacity:0;transform:scale(.65)}25%,65%{opacity:1;transform:scale(1)}85%,100%{opacity:0;transform:scale(.85)}}
+@media(prefers-reduced-motion:reduce){#menu .thought-trail i{animation:none;opacity:1}}
+
+#menu .menu-quick-help::before{background-image:url('assets/gojo-thinking.png');width:88px;height:88px;left:-120px;bottom:-26px}
+
+/* Give the thinking character a more noticeable silhouette. */
+#menu .menu-quick-help::before{width:120px;height:120px;left:-150px;bottom:-28px}
+@media(max-width:1050px){#menu .menu-quick-help{margin-left:150px}}

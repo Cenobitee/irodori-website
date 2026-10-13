@@ -1,0 +1,5 @@
+# Local deployment and private configuration
+.env*
+.vercel/
+node_modules/
+.openai/
