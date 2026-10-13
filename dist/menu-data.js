@@ -57,7 +57,7 @@ window.IRODORI_MENU=[
         "soldOut": false,
         "name": "California Roll",
         "description": "Shredded crabstick, cucumber and avocado rolled in a classic rice outside nori, sprinkled with sesame seeds",
-        "image": "california-roll.jpg"
+        "image": "california-roll-new.png"
       },
       {
         "soldOut": false,
