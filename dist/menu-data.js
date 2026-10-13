@@ -119,7 +119,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Chicken Teriyaki Avocado Roll",
-        "description": "Chicken teriyaki sushi roll drenched in its own juices!"
+        "description": "Chicken teriyaki sushi roll drenched in its own juices!",
+        "image": "chicken-teriyaki-avocado-roll.png"
       },
       {
         "soldOut": false,
