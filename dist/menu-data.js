@@ -68,7 +68,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "California Cream Cheese Roll",
-        "description": ""
+        "description": "",
+        "image": "california-cream-cheese-roll.png"
       },
       {
         "soldOut": true,
