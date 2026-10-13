@@ -114,7 +114,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Spicy California roll",
-        "description": "Our classic Cali roll in spicy flavour!"
+        "description": "Our classic Cali roll in spicy flavour!",
+        "image": "spicy-california-roll.png"
       },
       {
         "soldOut": false,
