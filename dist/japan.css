@@ -788,3 +788,4 @@ header{min-height:110px}
 .back-to-top:hover{background:#d71336;color:#fff6e5}
 .back-to-top:focus-visible{outline:3px solid #d71336;outline-offset:4px}
 @media(max-width:1050px){.back-to-top{display:none!important}}
+@media(min-width:621px){.language-on-cover .language-switch{left:var(--cover-language-left,auto);right:auto;top:var(--cover-language-top,38px)}}

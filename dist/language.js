@@ -28,3 +28,19 @@ switcher.addEventListener('click',e=>{const b=e.target.closest('[data-language]'
  const home=document.querySelector('#home');if(!home)return;
  new IntersectionObserver(entries=>document.body.classList.toggle('language-on-cover',entries[0].isIntersecting),{threshold:0}).observe(home);
 })();
+// Position the cover switch in the actual gap between Contact and Order Now.
+(() => {
+ const update=()=>{
+  if(!document.body.classList.contains('language-on-cover')||innerWidth<=620)return;
+  const contact=document.querySelector('header nav a[href="#contact"]');
+  const order=document.querySelector('#order-now');const header=document.querySelector('header');
+  if(!contact||!order||!header)return;
+  const a=contact.getBoundingClientRect(),b=order.getBoundingClientRect(),h=header.getBoundingClientRect();
+  const switcher=document.querySelector('.language-switch');if(!switcher)return;
+  const left=(a.right+b.left)/2-switcher.offsetWidth/2;
+  document.body.style.setProperty('--cover-language-left',`${left}px`);
+  document.body.style.setProperty('--cover-language-top',`${h.top+h.height/2-switcher.offsetHeight/2}px`);
+ };
+ const observer=new MutationObserver(update);observer.observe(document.body,{attributes:true,attributeFilter:['class']});
+ window.addEventListener('resize',update,{passive:true});document.fonts.ready.then(update);update();
+})();
