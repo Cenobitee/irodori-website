@@ -789,3 +789,10 @@ header{min-height:110px}
 .back-to-top:focus-visible{outline:3px solid #d71336;outline-offset:4px}
 @media(max-width:1050px){.back-to-top{display:none!important}}
 @media(min-width:621px){.language-on-cover .language-switch{left:var(--cover-language-left,auto);right:auto;top:var(--cover-language-top,38px)}}
+/* Cover language choice blends into the crimson navigation. */
+.language-on-cover .language-switch{background:transparent;border:0;border-radius:0;box-shadow:none;padding:0;gap:12px}
+.language-on-cover .language-switch button{background:transparent;color:#fff6e5;border-radius:0;padding:6px 1px;font-family:'Barlow Condensed','Yu Gothic',sans-serif;font-size:15px;letter-spacing:.6px;font-weight:700;border-bottom:1px solid transparent}
+.language-on-cover .language-switch button[aria-pressed=true]{background:transparent;color:#fff6e5;border-bottom-color:#fff6e5}
+.language-on-cover .language-switch button:not([aria-pressed=true]){opacity:.7}
+.language-on-cover .language-switch button:hover{opacity:1}
+@media(max-width:620px){.language-on-cover .language-switch{gap:9px}.language-on-cover .language-switch button{font-size:12px;padding:4px 0}}
