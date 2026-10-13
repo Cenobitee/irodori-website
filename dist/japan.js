@@ -126,3 +126,19 @@ document.addEventListener('click',event=>{
  document.addEventListener('pointermove',syncCursor,{passive:true});
  syncCursor();
 })();
+// A light sakura drift, hidden over the opening cover.
+(() => {
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ const layer=document.createElement('div');layer.className='sakura-layer cover-visible';layer.setAttribute('aria-hidden','true');
+ const count=matchMedia('(max-width:620px)').matches?9:18;
+ for(let i=0;i<count;i++){
+  const petal=document.createElement('span');petal.className='sakura-petal';
+  petal.style.cssText=`--petal-left:${(i*37.7)%100}%;--petal-size:${8+(i%5)*2}px;--petal-duration:${16+(i%7)*2}s;--petal-delay:${-i*2.7}s;--petal-drift:${(i%2?1:-1)*(35+(i%4)*22)}px;`;
+  layer.append(petal);
+ }
+ document.body.append(layer);
+ const home=document.querySelector('#home');
+ if(home)new IntersectionObserver(entries=>layer.classList.toggle('cover-visible',entries[0].isIntersecting),{threshold:0}).observe(home);
+ const update=()=>layer.classList.toggle('motion-off',reduced.matches||document.hidden);
+ reduced.addEventListener('change',update);document.addEventListener('visibilitychange',update);update();
+})();

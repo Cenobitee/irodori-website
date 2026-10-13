@@ -755,3 +755,9 @@ header{min-height:110px}
 .hero .hero-actions>.button:hover{background:#bc1230;color:#fff6e5}
 .hero .hero-actions>.text-link:hover{background:#f8dce3;color:#242320}
 @media(max-width:620px){.hero .hero-actions>a{font-size:19px;padding:12px 20px;min-height:50px}}
+.sakura-layer{position:fixed;inset:0;pointer-events:none;overflow:hidden;z-index:8;opacity:1;transition:opacity .4s;contain:strict}
+.sakura-layer.cover-visible,.sakura-layer.motion-off{opacity:0}
+.sakura-petal{position:absolute;left:var(--petal-left);top:-25px;width:var(--petal-size);height:calc(var(--petal-size)*.7);border-radius:85% 15% 80% 20%;background:linear-gradient(135deg,#fff0f5,#eea8c2 75%,#d67b9e);opacity:.6;animation:sakura-drift var(--petal-duration) linear var(--petal-delay) infinite;will-change:transform}
+.sakura-layer.cover-visible .sakura-petal,.sakura-layer.motion-off .sakura-petal{animation-play-state:paused}
+@keyframes sakura-drift{0%{transform:translate3d(0,-25px,0) rotate(0)}25%{transform:translate3d(calc(var(--petal-drift)*.3),25vh,0) rotate(95deg)}50%{transform:translate3d(var(--petal-drift),50vh,0) rotate(185deg)}75%{transform:translate3d(calc(var(--petal-drift)*.5),75vh,0) rotate(270deg)}100%{transform:translate3d(var(--petal-drift),calc(100vh + 40px),0) rotate(370deg)}}
+@media(prefers-reduced-motion:reduce){.sakura-layer{display:none}}
