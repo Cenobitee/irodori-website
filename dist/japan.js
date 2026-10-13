@@ -148,3 +148,11 @@ document.addEventListener('click',event=>{
  const update=()=>layer.classList.toggle('motion-off',reduced.matches||document.hidden);
  reduced.addEventListener('change',update);document.addEventListener('visibilitychange',update);update();
 })();
+// Desktop shortcut back to the opening cover.
+(() => {
+ const button=document.createElement('button');button.type='button';button.className='back-to-top';button.setAttribute('aria-label','Back to top');button.innerHTML='<span aria-hidden="true">↑</span>';
+ document.body.append(button);
+ const update=()=>button.classList.toggle('is-visible',window.scrollY>window.innerHeight*.5);
+ document.addEventListener('scroll',update,{passive:true});window.addEventListener('resize',update,{passive:true});
+ button.addEventListener('click',()=>{window.scrollTo({top:0,behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth'});history.replaceState(null,'',location.pathname+location.search+'#home');});update();
+})();
