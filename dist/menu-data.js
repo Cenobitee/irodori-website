@@ -243,7 +243,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Chicken & Vegetables",
-        "description": ""
+        "description": "",
+        "image": "chicken-vegetables-onigiri.png"
       },
       {
         "soldOut": false,
