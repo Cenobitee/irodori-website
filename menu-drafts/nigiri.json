@@ -1,0 +1,14 @@
+[
+ {"name":"Tamago Egg Nigiri","price":390,"description":""},
+ {"name":"Shrimp Nigiri","price":490,"description":"Steamed shrimp nigiri pieces wrapped with a thin nori strip"},
+ {"name":"Premium silken crabstick nigiri","price":null,"soldOut":true,"description":""},
+ {"name":"Mixed Nigiri Combo Box","price":1090,"description":"Eel, salmon, cuttlefish, tuna, crabstick, shrimp, tamago. 7 different types!"},
+ {"name":"Salmon nigiri","price":925,"description":""},
+ {"name":"Salmon Tuna Nigiri","price":1099,"description":"Half salmon, half tuna nigiri"},
+ {"name":"Tuna Nigiri","price":910,"description":"Quality tuna sashimi atop sticky rice"},
+ {"name":"Shrimp Salmon Tuna Cuttlefish Mixed Nigiri","price":1380,"description":"Shrimp, salmon, tuna, and soft cuttlefish set"},
+ {"name":"Tempura shrimp nigiri","price":698,"description":"Same as shrimp nigiri but fried instead of steamed"},
+ {"name":"Torched Salmon with aioli nigiri","price":900,"description":"Salmon nigiri lightly scorched with flambe soy aioli"},
+ {"name":"Torched Tuna BBQ Nigiri","price":null,"soldOut":true,"description":"Scorched tuna nigiri with BBQ sauce flambe glaze"},
+ {"name":"Eel Unagi Teriyaki Nigiri","price":799,"description":"Sweet eel nigiri imported from Japan"}
+]
