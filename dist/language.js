@@ -23,3 +23,8 @@ observer.observe(document.body,{subtree:true,childList:true,characterData:true})
 const observer=new MutationObserver(()=>{if(scheduled)return;scheduled=true;requestAnimationFrame(()=>{scheduled=false;apply();});});
 switcher.addEventListener('click',e=>{const b=e.target.closest('[data-language]');if(!b)return;language=b.dataset.language;try{localStorage.setItem('irodori-language',language)}catch{}apply();});apply();
 })();
+// Give the cover's order illustration its own space.
+(() => {
+ const home=document.querySelector('#home');if(!home)return;
+ new IntersectionObserver(entries=>document.body.classList.toggle('language-on-cover',entries[0].isIntersecting),{threshold:0}).observe(home);
+})();

@@ -782,3 +782,4 @@ header{min-height:110px}
 
 .language-japanese #varieties-title em[lang=ja]{display:none}
 
+@media(min-width:621px){.language-on-cover .language-switch{top:75px;right:190px}}
