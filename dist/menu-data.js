@@ -98,7 +98,8 @@ window.IRODORI_MENU=[
       }
     ],
     "name": "Sushi",
-    "image": "sushi-rolls-photo.jpg"
+    "image": "sushi-rolls-photo.jpg",
+    "categoryImage": "category-sushi-illustration.png"
   },
   {
     "options": [
@@ -218,7 +219,8 @@ window.IRODORI_MENU=[
       }
     ],
     "name": "Nigiri",
-    "image": "nigiri-menu-photo.jpg"
+    "image": "nigiri-menu-photo.jpg",
+    "categoryImage": "category-nigiri-illustration.png"
   },
   {
     "options": [
@@ -260,7 +262,8 @@ window.IRODORI_MENU=[
       }
     ],
     "name": "Onigiri",
-    "image": "onigiri-menu-photo.jpg"
+    "image": "onigiri-menu-photo.jpg",
+    "categoryImage": "category-onigiri-illustration.png"
   },
   {
     "options": [
@@ -317,6 +320,7 @@ window.IRODORI_MENU=[
       }
     ],
     "name": "Sashimi",
-    "image": "sashimi-menu-photo.jpg"
+    "image": "sashimi-menu-photo.jpg",
+    "categoryImage": "category-sashimi-illustration.png"
   }
 ];
