@@ -137,8 +137,14 @@ document.addEventListener('click',event=>{
   layer.append(petal);
  }
  document.body.append(layer);
- const home=document.querySelector('#home');
- if(home)new IntersectionObserver(entries=>layer.classList.toggle('cover-visible',entries[0].isIntersecting),{threshold:0}).observe(home);
+ const story=document.querySelector('#story');
+ const updateStart=()=>{
+  if(!story)return;
+  layer.classList.toggle('cover-visible',story.getBoundingClientRect().top>=window.innerHeight*.5);
+ };
+ document.addEventListener('scroll',updateStart,{passive:true});
+ window.addEventListener('resize',updateStart,{passive:true});
+ updateStart();
  const update=()=>layer.classList.toggle('motion-off',reduced.matches||document.hidden);
  reduced.addEventListener('change',update);document.addEventListener('visibilitychange',update);update();
 })();
