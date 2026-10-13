@@ -40,22 +40,6 @@ window.IRODORI_MENU=[
       [
         "Shrimp Tempura Roll",
         550
-      ],
-      [
-        "Shrimp Tempura Bullet Roll",
-        null
-      ],
-      [
-        "Trident Crispy Nori Roll",
-        675
-      ],
-      [
-        "Inari sushi 4pc · 4 pieces",
-        null
-      ],
-      [
-        "Crispy Katsu Curry Chicken stuffed Inari Sushi",
-        null
       ]
     ],
     "id": "sushi",
@@ -119,26 +103,6 @@ window.IRODORI_MENU=[
         "name": "Shrimp Tempura Roll",
         "description": "A classic favorite! Crispy fried tempura battered shrimp in a delectable roll with splash of eel sauce!",
         "image": "shrimp-tempura-roll.png"
-      },
-      {
-        "soldOut": true,
-        "name": "Shrimp Tempura Bullet Roll",
-        "description": "Shrimp tempura, avocado, cucumber, cream cheese, rolled in roe"
-      },
-      {
-        "soldOut": false,
-        "name": "Trident Crispy Nori Roll",
-        "description": "Tuna, salmon, cream cheese. Tempura fried maki"
-      },
-      {
-        "soldOut": true,
-        "name": "Inari sushi 4pc",
-        "description": "Sweet n savoury tofu skin wrapped in your flavour choice"
-      },
-      {
-        "soldOut": true,
-        "name": "Crispy Katsu Curry Chicken stuffed Inari Sushi",
-        "description": "Sweet savoury tofu skin with generous fried chicken katsu inside served with katsu curry dipping sauce"
       }
     ],
     "name": "Sushi",
