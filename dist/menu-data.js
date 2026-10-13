@@ -14,19 +14,7 @@ window.IRODORI_MENU=[
         550
       ],
       [
-        "California Nori outside roll",
-        480
-      ],
-      [
-        "Roe California Roll",
-        null
-      ],
-      [
-        "California Tamago Egg Maki with Roe",
-        599
-      ],
-      [
-        "California Cream Cheese Roll with Roe",
+        "California Cream Cheese Roll",
         635
       ],
       [
@@ -119,22 +107,7 @@ window.IRODORI_MENU=[
       },
       {
         "soldOut": false,
-        "name": "California Nori outside roll",
-        "description": "Whole crabstick, avocado, cucumber, sticky rice with nori outside"
-      },
-      {
-        "soldOut": true,
-        "name": "Roe California Roll",
-        "description": "Shredded crabstick mayo, avocado, cucumber, rolled in roe"
-      },
-      {
-        "soldOut": false,
-        "name": "California Tamago Egg Maki with Roe",
-        "description": ""
-      },
-      {
-        "soldOut": false,
-        "name": "California Cream Cheese Roll with Roe",
+        "name": "California Cream Cheese Roll",
         "description": ""
       },
       {

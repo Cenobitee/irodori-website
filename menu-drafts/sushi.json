@@ -15,23 +15,7 @@
     "description": "Our classic Cali roll in spicy flavour!"
   },
   {
-    "name": "California Nori outside roll",
-    "price": 480,
-    "description": "Whole crabstick, avocado, cucumber, sticky rice with nori outside"
-  },
-  {
-    "name": "Roe California Roll",
-    "price": null,
-    "soldOut": true,
-    "description": "Shredded crabstick mayo, avocado, cucumber, rolled in roe"
-  },
-  {
-    "name": "California Tamago Egg Maki with Roe",
-    "price": 599,
-    "description": ""
-  },
-  {
-    "name": "California Cream Cheese Roll with Roe",
+    "name": "California Cream Cheese Roll",
     "price": 635,
     "description": ""
   },
