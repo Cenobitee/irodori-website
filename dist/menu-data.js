@@ -6,14 +6,6 @@ window.IRODORI_MENU=[
         370
       ],
       [
-        "Jalapeno/Cucumber Maki",
-        370
-      ],
-      [
-        "Avocado Tomago Egg Maki",
-        450
-      ],
-      [
         "California Roll",
         525
       ],
@@ -112,16 +104,6 @@ window.IRODORI_MENU=[
         "name": "Tamago Egg Maki",
         "description": "Japanese tamago nori roll",
         "image": "tamago-egg-maki.jpg"
-      },
-      {
-        "soldOut": false,
-        "name": "Jalapeno/Cucumber Maki",
-        "description": "Spicy hot n cool n fresh all at once!"
-      },
-      {
-        "soldOut": false,
-        "name": "Avocado Tomago Egg Maki",
-        "description": "Creamy avocado with Japanese tamago egg omelette maki"
       },
       {
         "soldOut": false,
