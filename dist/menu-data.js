@@ -223,7 +223,7 @@ window.IRODORI_MENU=[
   {
     "options": [
       [
-        "Chicken & Vegetables",
+        "Teriyaki Chicken & Vegetables",
         null
       ],
       [
@@ -242,7 +242,7 @@ window.IRODORI_MENU=[
     "varieties": [
       {
         "soldOut": false,
-        "name": "Chicken & Vegetables",
+        "name": "Teriyaki Chicken & Vegetables",
         "description": "",
         "image": "chicken-vegetables-onigiri.png"
       },
@@ -255,7 +255,8 @@ window.IRODORI_MENU=[
       {
         "soldOut": false,
         "name": "Crab Onigiri",
-        "description": ""
+        "description": "",
+        "image": "crab-onigiri.png"
       }
     ],
     "name": "Onigiri",
