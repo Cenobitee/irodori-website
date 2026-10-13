@@ -796,3 +796,11 @@ header{min-height:110px}
 .language-on-cover .language-switch button:not([aria-pressed=true]){opacity:.7}
 .language-on-cover .language-switch button:hover{opacity:1}
 @media(max-width:620px){.language-on-cover .language-switch{gap:9px}.language-on-cover .language-switch button{font-size:12px;padding:4px 0}}
+/* Minimal cover language toggle. */
+.language-on-cover .language-switch{gap:0;align-items:center}
+.language-on-cover .language-switch button{position:relative;padding:6px 10px;font-family:'DM Sans','Yu Gothic',sans-serif;font-size:12px;font-weight:600;letter-spacing:.2px;border:0!important;line-height:1.4;opacity:.6}
+.language-on-cover .language-switch button+button{border-left:1px solid #fff6e54d!important}
+.language-on-cover .language-switch button[aria-pressed=true]{opacity:1;color:#fff6e5}
+.language-on-cover .language-switch button[aria-pressed=true]::after{content:'';position:absolute;width:3px;height:3px;left:50%;bottom:0;border-radius:50%;background:#fff6e5;transform:translateX(-50%)}
+.language-on-cover .language-switch button:hover{opacity:1}
+@media(max-width:620px){.language-on-cover .language-switch button{font-size:11px;padding:5px 7px}}
