@@ -26,7 +26,7 @@ window.IRODORI_MENU=[
         525
       ],
       [
-        "Simple Salmon maki roll · 6 pieces",
+        "Salmon maki roll · 6 pieces",
         650
       ],
       [
@@ -124,8 +124,9 @@ window.IRODORI_MENU=[
       },
       {
         "soldOut": false,
-        "name": "Simple Salmon maki roll",
-        "description": "Salmon sashimi in nori and perfect sleek, thin sushi rice, 6 pcs"
+        "name": "Salmon maki roll",
+        "description": "Salmon sashimi in nori and perfect sleek, thin sushi rice, 6 pcs",
+        "image": "salmon-maki-roll.png"
       },
       {
         "soldOut": false,
