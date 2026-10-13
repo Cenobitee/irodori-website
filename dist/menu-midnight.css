@@ -198,3 +198,6 @@
 .varieties-list button{justify-self:start;background:#d71336;color:#fff6e5;border:1px solid #222c26;padding:7px 13px;border-radius:3px;font-size:11px;font-weight:800;cursor:pointer}
 .varieties-list button:disabled{background:#ddd7c9;color:#625f55;cursor:default}
 @media(max-width:650px){#varieties-dialog{padding:22px 16px;max-width:94vw;width:94vw}.varieties-list{grid-template-columns:1fr}#varieties-dialog h2{font-size:35px}.varieties-list h3{font-size:22px}}
+/* Match the reference popup: wide and nearly full-height. */
+#varieties-dialog{width:min(980px,94vw);max-width:94vw;height:98svh;max-height:98svh;box-sizing:border-box;margin:auto;padding:28px;overflow-y:auto;overflow-x:hidden;scrollbar-gutter:stable}
+@media(max-width:650px){#varieties-dialog{width:94vw;max-width:94vw;height:94svh;max-height:94svh;padding:22px 16px}}
