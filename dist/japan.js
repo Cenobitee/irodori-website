@@ -108,3 +108,21 @@ document.addEventListener('click',event=>{
  event.preventDefault();
  document.querySelector('#order-now')?.click();
 });
+
+// Keep the custom pointer in the browser's top layer for every modal.
+(() => {
+ const cursor=document.querySelector('.chopstick-cursor');
+ if(!cursor)return;
+ const syncCursor=()=>{
+  const dialogs=[...document.querySelectorAll('dialog[open]')];
+  const host=dialogs.at(-1)||document.body;
+  if(cursor.parentElement!==host)host.append(cursor);
+ };
+ const observer=new MutationObserver(syncCursor);
+ document.querySelectorAll('dialog').forEach(dialog=>{
+  observer.observe(dialog,{attributes:true,attributeFilter:['open']});
+  dialog.addEventListener('close',syncCursor);
+ });
+ document.addEventListener('pointermove',syncCursor,{passive:true});
+ syncCursor();
+})();
