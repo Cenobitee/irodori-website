@@ -5,10 +5,11 @@ let menuPage=0;
 const pageSize=5;
 function renderMenu(){
  const term=$('#search').value.toLowerCase().trim();
+ let hint=document.querySelector('.category-hint');if(!hint){hint=document.createElement('p');hint.className='category-hint';hint.textContent='Choose a category to explore its varieties.';$('#menu-grid').before(hint)}hint.hidden=category!=='All'||!!term;
  $('#menu-grid').classList.toggle('varieties-grid',category!=='All'||!!term);
  if(category==='All'&&!term){
  const copy={Sushi:'Rolled rice, nori and your favourite fillings.',Nigiri:'A delicate topping over seasoned rice.',Onigiri:'Rice, savoury fillings and a little comfort.',Sashimi:'Explore salmon, tuna and more.'};
- $('#menu-grid').innerHTML=menu.map(p=>`<article class="food-card category-card"><button class="category-cover" data-open-category="${p.category}" aria-label="View ${p.category} varieties"><div class="food-image"><img src="assets/${p.categoryImage||p.image}" alt="${p.category}" loading="lazy"></div><h3>${p.category}</h3><p>${copy[p.category]}</p><div class="category-explore">Explore ${p.options.length} varieties <span>↗</span></div></button></article>`).join('');
+ $('#menu-grid').innerHTML=menu.map(p=>`<article class="food-card category-card"><button class="category-cover" data-open-category="${p.category}" aria-label="View ${p.category} varieties"><div class="food-image"><img src="assets/${p.categoryImage||p.image}" alt="${p.category}" loading="lazy"></div><h3>${p.category}</h3><p>${copy[p.category]}</p><div class="category-explore">View varieties <span>→</span></div></button></article>`).join('');
  const pager=document.querySelector('.menu-pagination');if(pager)pager.hidden=true;
  return;
  }
