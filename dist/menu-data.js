@@ -83,7 +83,7 @@ window.IRODORI_MENU=[
         "soldOut": false,
         "name": "Salmon maki roll",
         "description": "Salmon sashimi in nori and perfect sleek, thin sushi rice, 6 pcs",
-        "image": "salmon-maki-roll.png"
+        "image": "salmon-maki-roll-v2.png"
       },
       {
         "soldOut": false,
