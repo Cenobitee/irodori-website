@@ -209,3 +209,15 @@
 #menu .category-explore span{font-size:18px;color:#a80e29}
 #menu .category-cover:hover .category-explore{background:transparent;color:#d71336;border-bottom-color:#d71336}
 #menu .category-cover:hover .category-explore span{color:#d71336}
+/* Mobile category cards follow their content instead of stretching to a screen. */
+@media(max-width:620px){
+ #menu{height:auto;min-height:0!important;overflow:visible}
+ #menu .menu-grid{grid-auto-rows:auto;grid-template-rows:none;align-items:start;gap:20px}
+ #menu .category-card{height:auto;min-height:0;padding-bottom:0}
+ #menu .category-cover{height:auto;min-height:0;display:flex;flex-direction:column}
+ #menu .category-cover .food-image{flex:none;min-height:0;height:clamp(155px,48vw,215px);aspect-ratio:auto;width:100%}
+ #menu .category-cover .food-image img{height:100%;object-fit:cover;object-position:center;transform:none}
+ #menu .category-cover h3{flex:none;margin:14px 16px 8px;font-size:27px;line-height:1.1}
+ #menu .category-cover p{flex:none;min-height:0;height:auto;margin:0 16px 12px;font-size:13px;line-height:1.55}
+ #menu .category-explore{flex:none;min-height:0;margin:0 16px 16px;padding:5px 0;font-size:12px}
+}
