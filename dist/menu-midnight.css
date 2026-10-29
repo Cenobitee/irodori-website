@@ -221,3 +221,84 @@
  #menu .category-cover p{flex:none;min-height:0;height:auto;margin:0 16px 12px;font-size:13px;line-height:1.55}
  #menu .category-explore{flex:none;min-height:0;margin:0 16px 16px;padding:5px 0;font-size:12px}
 }
+
+/* Give the contact section a clear, centered content column and concise height. */
+.get-in-touch{
+  width:100%;
+  max-width:none;
+  min-height:0;
+  height:auto;
+  margin:0;
+  padding:clamp(54px,6vw,88px) clamp(24px,5vw,80px) clamp(48px,5vw,72px);
+}
+.get-in-touch>.eyebrow,
+.get-in-touch>h2,
+.get-in-touch>p:not(.eyebrow),
+.get-in-touch>.contact-grid,
+.get-in-touch>.policy-link{
+  width:min(100%,1280px);
+  margin-left:auto;
+  margin-right:auto;
+}
+.get-in-touch>.eyebrow{margin-top:0;margin-bottom:8px}
+.get-in-touch>h2{
+  font-size:clamp(54px,6.4vw,88px);
+  line-height:.96;
+  margin-top:0;
+  margin-bottom:18px;
+  letter-spacing:-1px;
+}
+.get-in-touch>p:not(.eyebrow){
+  max-width:1280px;
+  font-size:clamp(14px,1.2vw,17px);
+  line-height:1.7;
+  margin-top:0;
+  margin-bottom:0;
+}
+.contact-grid{
+  grid-template-columns:repeat(3,minmax(0,1fr));
+  align-items:stretch;
+  gap:22px;
+  margin-top:36px;
+  margin-bottom:28px;
+}
+.contact-grid>a{
+  min-width:0;
+  min-height:210px;
+  padding:24px 25px 22px;
+  display:flex;
+  flex-direction:column;
+  justify-content:flex-start;
+}
+.contact-grid h3{font-size:clamp(28px,2.3vw,36px);line-height:1.05;margin:22px 0 14px}
+.contact-grid strong{font-size:14px;overflow-wrap:anywhere}
+.contact-grid p{font-size:13px;line-height:1.55;margin-top:14px!important}
+.get-in-touch>.policy-link{
+  display:flex;
+  width:max-content;
+  max-width:100%;
+  margin-top:0!important;
+  padding:11px 15px;
+  background:var(--cream);
+  color:var(--ink);
+  border:2px solid var(--ink);
+  box-shadow:3px 3px var(--ink);
+  text-decoration:none;
+  font-size:12px;
+  line-height:1.2;
+}
+.get-in-touch>.policy-link:hover{transform:translate(1px,1px);box-shadow:2px 2px var(--ink)}
+@media(max-width:850px){
+  .contact-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+  .contact-grid>a:last-child{grid-column:1/-1;min-height:0}
+}
+@media(max-width:620px){
+  .get-in-touch{padding:52px 6% 58px}
+  .get-in-touch>h2{font-size:clamp(46px,12vw,60px);margin-bottom:14px}
+  .get-in-touch>p:not(.eyebrow){font-size:13px;line-height:1.65}
+  .contact-grid{grid-template-columns:1fr;gap:14px;margin-top:26px;margin-bottom:23px}
+  .contact-grid>a,.contact-grid>a:last-child{grid-column:auto;min-height:0;padding:20px 19px 18px}
+  .contact-grid h3{font-size:30px;margin:15px 0 11px}
+  .contact-grid p{font-size:12px;margin-top:10px!important}
+}
+
